@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/home/azureuser/.openclaw/workspace/skills/jira-critical/jira-cli:*)"
+    ],
+    "deny": [
+      "WebFetch",
+      "WebSearch",
+      "Write",
+      "Edit",
+      "Read(/home/azureuser/.openclaw/.env)",
+      "Read(/home/azureuser/fleet-planner/.env)"
+    ]
+  }
+}

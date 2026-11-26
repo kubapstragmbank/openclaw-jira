@@ -6,7 +6,7 @@ metadata: {"openclaw":{"requires":{"env":["JIRA_BASE_URL","JIRA_TOKEN"],"bins":[
 
 # Obsługa krytycznych zadań Jira
 
-Narzędzie: `/usr/bin/python3 /home/azureuser/.openclaw/workspace/skills/jira-critical/jira.py <komenda>`
+Narzędzie: `/home/azureuser/.openclaw/workspace/skills/jira-critical/jira-cli <komenda>`
 (dalej: JIRA)
 
 1. Uruchom `JIRA poll`.

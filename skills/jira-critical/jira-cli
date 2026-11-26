@@ -1,0 +1,3 @@
+#!/bin/bash
+# Jedyny program, który agent może uruchomić: klient JiraMock (poll / comment / ack)
+exec /usr/bin/python3 /home/azureuser/.openclaw/workspace/skills/jira-critical/jira.py "$@"

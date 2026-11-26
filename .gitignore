@@ -3,3 +3,8 @@
 jira-seen.json
 *.pub
 *.pem
+# sesje i konfiguracja lokalna Claude / OpenClaw
+.claude/
+.claude-openclaw/
+.openclaw/
+exec-approvals.json
