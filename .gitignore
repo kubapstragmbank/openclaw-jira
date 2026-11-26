@@ -1,0 +1,5 @@
+.env
+*.log
+jira-seen.json
+*.pub
+*.pem
